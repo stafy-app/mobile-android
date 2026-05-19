@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem \"D:\\\\De lucru\\\\GitHub Repositories\\\\stafy-mobile\\\\src\" -Recurse | Where-Object { -not $_.PSIsContainer } | Select-Object FullName | Format-Table -AutoSize -Wrap)",
+      "PowerShell(Get-ChildItem \"D:\\\\De lucru\\\\GitHub Repositories\\\\stafy-mobile\" | Where-Object { $_.Name -notin @\\(\".expo\",\".idea\",\"node_modules\",\"android\",\"ios\",\".git\"\\) } | Select-Object Name, PSIsContainer | Sort-Object PSIsContainer -Descending)",
+      "Bash(powershell -Command \"Get-Content app/src/main/java/com/example/stafy_android/data/remote/DashboardModels.kt | Select-String 'data class' | head -15\")",
+      "PowerShell(adb devices *)",
+      "PowerShell(Get-ChildItem *)",
+      "PowerShell(Test-Path *)"
+    ]
+  }
+}

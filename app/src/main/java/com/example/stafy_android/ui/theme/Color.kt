@@ -1,0 +1,55 @@
+package com.example.stafy_android.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+val Primary100 = Color(0xFFFEECD9)
+val Primary200 = Color(0xFFFDDAB0)
+val Primary300 = Color(0xFFFCBF80)
+val Primary400 = Color(0xFFFA9E4D)
+val Primary500 = Color(0xFFF77518)
+val Primary600 = Color(0xFFCC5D10)
+val Primary700 = Color(0xFF99430A)
+val Primary800 = Color(0xFF662C05)
+val Primary900 = Color(0xFF331502)
+
+val LightSecondary50 = Color(0xFFF8F7F5)
+val LightSecondary100 = Color(0xFFF1F5F9)
+val LightSecondary200 = Color(0xFFE2E8F0)
+val LightSecondary300 = Color(0xFFCBD5E1)
+val LightSecondary400 = Color(0xFF94A3B8)
+val LightSecondary500 = Color(0xFF64748B)
+val LightSecondary600 = Color(0xFF475569)
+val LightSecondary700 = Color(0xFF334155)
+val LightSecondary800 = Color(0xFF1E293B)
+val LightSecondary900 = Color(0xFF0F172A)
+
+val DarkSecondary50 = Color(0xFF0F172A)
+val DarkSecondary100 = Color(0xFF1E293B)
+val DarkSecondary200 = Color(0xFF334155)
+val DarkSecondary300 = Color(0xFF475569)
+val DarkSecondary400 = Color(0xFF64748B)
+val DarkSecondary500 = Color(0xFF94A3B8)
+val DarkSecondary600 = Color(0xFFCBD5E1)
+val DarkSecondary700 = Color(0xFFE2E8F0)
+val DarkSecondary800 = Color(0xFFF1F5F9)
+val DarkSecondary900 = Color(0xFFF8FAFC)
+
+val Rose600 = Color(0xFFE11D48)
+val White = Color(0xFFFFFFFF)
+val Black40 = Color(0x66000000)
+val Black50 = Color(0x80000000)
+val Primary500_30 = Color(0x4DF77518)
+
+val ChartCourse = Color(0xFFEA580C)
+val ChartMeeting = Color(0xFF1E293B)
+val ChartDemo = Color(0xFF94A3B8)
+val ChartDefault = Color(0xFFCBD5E1)
+
+val TipOrangeBg = Color(0xFFFFEDD5)
+val TipBlueBg = Color(0xFFDBEAFE)
+val TipIndigoBg = Color(0xFFEEF2FF)
+val TipGreenBg = Color(0xFFDCFCE7)
+
+val Success = Color(0xFF16A34A)
+val Error = Color(0xFFDC2626)
+val Warning = Color(0xFFF59E0B)
