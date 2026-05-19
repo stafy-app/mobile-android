@@ -6,7 +6,10 @@
       "Bash(powershell -Command \"Get-Content app/src/main/java/com/example/stafy_android/data/remote/DashboardModels.kt | Select-String 'data class' | head -15\")",
       "PowerShell(adb devices *)",
       "PowerShell(Get-ChildItem *)",
-      "PowerShell(Test-Path *)"
+      "PowerShell(Test-Path *)",
+      "Bash(rm \"D:\\\\Andrei Facultate\\\\PADMW\\\\Stafyandroid\\\\app\\\\src\\\\main\\\\java\\\\com\\\\example\\\\stafy_android\\\\data\\\\local\\\\AppDatabase.kt\")",
+      "Bash(rmdir \"D:\\\\Andrei Facultate\\\\PADMW\\\\Stafyandroid\\\\app\\\\src\\\\main\\\\java\\\\com\\\\example\\\\stafy_android\\\\data\\\\local\")",
+      "Bash(rm \"D:\\\\Andrei Facultate\\\\PADMW\\\\Stafyandroid\\\\app\\\\src\\\\main\\\\java\\\\com\\\\example\\\\stafy_android\\\\di\\\\DatabaseModule.kt\")"
     ]
   }
 }
